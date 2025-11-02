@@ -1,5 +1,7 @@
 # Plotting Helper: `ysy_plot_helper.py`
 
+## Note: This source code was intended for use by my collaborating developers. However, it stopped at version v1.6.0 (the corresponding package release version is also v1.6.0). In v1.7.0, we updated many new features and optimized the source code. We have not yet released the relevant source code and have decided to temporarily stop further updates and maintenance of this source code (due to limited personal resources). However, we are very happy to distribute it via private email for anyone to use freely. Please contact us if needed.
+
 A lightweight and pragmatic personal Python plotting helper based on Matplotlib.
 
 It provides an "out-of-the-box" standardized plotting function and a composable temporary style loader to help you maintain a consistent and aesthetically pleasing plotting style across Jupyter Notebooks, Python scripts, and academic papers.

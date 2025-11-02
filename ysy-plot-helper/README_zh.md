@@ -1,6 +1,8 @@
 
 # 绘图助手 `ysy_plot_helper.py`
 
+## Note: This source code was intended for use by my collaborating developers. However, it stopped at version v1.6.0 (the corresponding package release version is also v1.6.0). In v1.7.0, we updated many new features and optimized the source code. We have not yet released the relevant source code and have decided to temporarily stop further updates and maintenance of this source code (due to limited personal resources). However, we are very happy to distribute it via private email for anyone to use freely. Please contact us if needed.
+
 一个轻量、务实的个人 Python 绘图助手，基于 Matplotlib。
 
 提供一个“开箱即用”的标准化绘图入口和一个可组合的临时样式加载器，帮助您在 Jupyter Notebook、Python 脚本与学术论文之间保持一致、美观的出图风格。
